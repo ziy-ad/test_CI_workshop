@@ -12,6 +12,6 @@ jobs:
 │       │   BUILD_REPOSITORY: ${{ github.repository }}                                                                                                                                       │
 │       │   BUILD_BRANCH: ${{ github.ref_name }}                                                                                                                                             │
 │       │   BUILD_SHA: ${{ github.sha }}
-      - run: |
-        gcc src/main.c -o program
-        ./program
+        run: |
+          gcc src/main.c -o program
+          ./program
